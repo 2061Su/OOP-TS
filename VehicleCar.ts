@@ -1,0 +1,31 @@
+class Vehicle {
+    move(): void {
+        console.log("Vehicle is moving.");
+    }
+}
+
+class Car extends Vehicle {
+    move(): void {
+        console.log("Car is driving.");
+    }
+}
+
+class Bike extends Vehicle {
+    move(): void {
+        console.log("Bike is riding.");
+    }
+}
+
+class Airplane extends Vehicle {
+    move(): void {
+        console.log("Airplane is flying.");
+    }
+}
+
+const car = new Car();
+const bike = new Bike();
+const airplane = new Airplane();
+
+car.move();
+bike.move();
+airplane.move();
